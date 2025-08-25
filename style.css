@@ -1,0 +1,163 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f9f9f9; /* Light gray */
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* Main Container */
+.container {
+  width: 100%;
+  max-width: 500px;
+  background: #fff; /* White card */
+  border-radius: 16px;
+  padding: 35px 30px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 40px; /* Space between form and visit history */
+}
+
+/* Headings */
+h1, h2 {
+  text-align: center;
+  color: #FF4500; /* Orangered accent */
+  font-weight: 600;
+}
+
+/* Form Styling - Vertical Layout */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input, form textarea {
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+form input:focus,
+form textarea:focus {
+  border-color: #FF4500;
+  box-shadow: 0 0 6px rgba(255,69,0,0.2);
+}
+
+form textarea {
+  resize: none;
+  min-height: 80px;
+}
+
+/* Fancy Buttons */
+form button {
+  padding: 14px;
+  border-radius: 25px;
+  border: 2px solid #FF4500;
+  background: #fff;
+  color: #FF4500;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+form button:hover {
+  background: #FF4500;
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(255,69,0,0.3);
+}
+
+/* Visit History Section */
+.visit-history {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.visit-history h2 {
+  margin-bottom: 10px;
+  color: #FF4500; /* Match theme */
+  font-weight: 600;
+}
+
+/* Table Container */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+table th, table td {
+  padding: 14px 18px;
+  text-align: left;
+}
+
+table th {
+  background: #FF4500; /* Orangered header */
+  color: #fff; /* White text */
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+table tbody tr:nth-child(even) {
+  background: #fff7f3; /* Very light orange shade */
+}
+
+table tbody tr:hover {
+  background: #ffe0d1; /* Softer orange hover */
+}
+
+/* Action Buttons */
+.action-btn {
+  background: #fff;
+  border: 2px solid #FF4500;
+  color: #FF4500;
+  padding: 6px 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+  background: #FF4500;
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(255,69,0,0.3);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+    padding: 25px 20px;
+  }
+
+  form input, form textarea, form button {
+    font-size: 14px;
+    padding: 12px;
+  }
+
+  table th, table td {
+    font-size: 12px;
+    padding: 10px;
+  }
+}

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Visit Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🏠 Client Visit Tracker</h1>
+
+    <!-- Form -->
+    <form id="visitForm">
+      <input type="text" id="clientName" placeholder="Client Name" required>
+      <input type="tel" id="phone" placeholder="Phone Number" required>
+      <input type="date" id="visitDate" required>
+      <input type="text" id="purpose" placeholder="Purpose of Visit" required>
+      <textarea id="notes" placeholder="Notes"></textarea>
+      <button type="submit">Add Visit</button>
+    </form>
+
+    <h2>📋 Visit History</h2>
+<div class="visit-history">
+  <div class="table-container">
+    <table id="visitTable">
+      <thead>
+        <tr>
+          <th>Client</th>
+          <th>Phone</th>
+          <th>Date</th>
+          <th>Purpose</th>
+          <th>Notes</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</div>
+
+
+  <!-- Supabase JS Library -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <!-- Your Script -->
+  <script src="script.js"></script>
+</body>
+</html>
